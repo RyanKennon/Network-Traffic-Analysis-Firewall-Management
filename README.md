@@ -11,25 +11,69 @@ This project focuses on analyzing network traffic and observing how firewall rul
 ## Environments and Technologies Used
 
 - Microsoft Azure
-- Azure Virtual Network
+- Windows 10 Pro
+- Ubuntu Server 22
 - Windows PowerShell
 - Wireshark
 - Remote Desktop Protocol (RDP)
+- Azure Network Security Groups (NSG)
 
 ---
 
+## Table of Contents
 
+- [1) Create Virtual Machines](#1-create-virtual-machines)
+- [2) Install a Packet Sniffer](#2-install-a-packet-sniffer)
+- [3) View Network Traffic in Wireshark](#3-view-network-traffic-in-wireshark)
+- [4) Start and Observe a Perpetual Ping](#4-start-and-observe-a-perpetual-ping)
+- [5) Deploy a Network Firewall](#5-deploy-a-network-firewall)
+- [6) Delete a Network Firewall](#6-delete-a-network-firewall)
 
 ---
 
 ### 1) Create Virtual Machines
 
-- **Platform:** Microsoft Azure
-- **First Virtual Machine:** Windows 10 Pro
-- **Second Virtual Machine:** Ubuntu Server 22
-- **The Resource Group and Virtual Network must be the same for both Virtual Machines**
+1. In **Microsoft Azure** search **Resource Groups** in the search bar and select **Create** then give the **Resource Group** the following settings then create the **Resource Group**
+- **Name:** RG-01
+- **Reigon:** South Central US
 
 <p align="center">
+  <img width="405" height="235" alt="Untitled Diagram-Page-1 drawio" src="https://github.com/user-attachments/assets/d4cc5c19-c733-4edc-929a-2821aebd49f0" />
+</p>
+
+2. Seach **Virtual Machines** then **create** then give the **Virtual Machine** the following settings then create the **Virtual Machine**
+  - **Basics**
+    - **Resource Group:** RG-01
+    - **Name:** Windows-VM
+    - **Image:** Windows 10 Pro
+    - **Size:** 2vcpus
+    - **Username:** userryan
+    - **Password:** Cyberlab123!
+  - **Networking**
+    - **Virtual Network:** vnet-southcentralus (RG-01)
+    - **Subnet:** snet-southcentralus-1
+   
+<p align="center">
+  <img width="619" height="449" alt="Untitled Diagram-Page-2 drawio" src="https://github.com/user-attachments/assets/0831319f-6f1f-4b18-977d-a896c056d308" />
+  <img width="412" height="225" alt="Untitled Diagram-Page-3 drawio" src="https://github.com/user-attachments/assets/0a7e3a6d-5c61-47c7-b117-b2e66d87e2c4" />
+</p>
+
+ 3. Seach **Virtual Machines** then **create** then give the **Virtual Machine** the following settings then create the **Virtual Machine**
+  - **Basics**
+    - **Resource Group:** RG-01
+    - **Name:** Linux-VM
+    - **Image:** Ubuntu Server 22
+    - **Size:** 2vcpus
+    - **Username:** userryan
+    - **Password:** Cyberlab123!
+  - **Networking**
+    - **Virtual Network:** vnet-southcentralus (RG-01)
+    - **Subnet:** snet-southcentralus-1
+
+<p align="center">
+  <img width="517" height="504" alt="Untitled Diagram-Page-4 drawio" src="https://github.com/user-attachments/assets/43ec04d9-ba17-42b5-990e-b234bc3e648c" />
+  <br>
+  <img width="407" height="221" alt="Untitled Diagram-Page-5 drawio" src="https://github.com/user-attachments/assets/44346588-3a62-4d87-8a09-a2dd0aa7fab6" />
   <img width="1812" height="573" alt="Untitled Diagram-Page-1 drawio" src="https://github.com/user-attachments/assets/e1028cc7-0cb8-4058-b479-2a6df68293fa" />
 </p>
 
