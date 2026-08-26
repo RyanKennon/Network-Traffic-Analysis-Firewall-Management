@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/78186a32-39bf-43a2-af4e-d94f14fff748" />
+  <img src="Images/Header.png" img width="200" height="200" alt="image">
 </p>
 
 # Network Traffic Analysis & Firewall Management
@@ -38,7 +38,7 @@ This project focuses on analyzing network traffic and observing how firewall rul
 - **Reigon:** South Central US
 
 <p align="center">
-  <img width="405" height="235" alt="Untitled Diagram-Page-1 drawio" src="https://github.com/user-attachments/assets/d4cc5c19-c733-4edc-929a-2821aebd49f0" />
+  <img src="Images/Image%201.png" img width="405" height="235" alt="Untitled Diagram-Page-1 drawio">
 </p>
 
 2. Seach **Virtual Machines** then **create** then give the **Virtual Machine** the following settings then create the **Virtual Machine**
@@ -54,8 +54,8 @@ This project focuses on analyzing network traffic and observing how firewall rul
     - **Subnet:** snet-southcentralus-1
    
 <p align="center">
-  <img width="619" height="449" alt="Untitled Diagram-Page-2 drawio" src="https://github.com/user-attachments/assets/0831319f-6f1f-4b18-977d-a896c056d308" />
-  <img width="412" height="225" alt="Untitled Diagram-Page-3 drawio" src="https://github.com/user-attachments/assets/0a7e3a6d-5c61-47c7-b117-b2e66d87e2c4" />
+  <img src="Images/Image%202.png" img width="619" height="449" alt="Untitled Diagram-Page-2 drawio">
+  <img src="Images/Image%203.png" img width="412" height="225" alt="Untitled Diagram-Page-3 drawio">
 </p>
 
  3. Seach **Virtual Machines** then **create** then give the **Virtual Machine** the following settings then create the **Virtual Machine**
@@ -71,10 +71,10 @@ This project focuses on analyzing network traffic and observing how firewall rul
     - **Subnet:** snet-southcentralus-1
 
 <p align="center">
-  <img width="517" height="504" alt="Untitled Diagram-Page-4 drawio" src="https://github.com/user-attachments/assets/43ec04d9-ba17-42b5-990e-b234bc3e648c" />
+  <img src="Images/Image%204.png" img width="517" height="504" alt="Untitled Diagram-Page-4 drawio">
   <br>
-  <img width="407" height="221" alt="Untitled Diagram-Page-5 drawio" src="https://github.com/user-attachments/assets/44346588-3a62-4d87-8a09-a2dd0aa7fab6" />
-  <img width="1812" height="573" alt="Untitled Diagram-Page-1 drawio" src="https://github.com/user-attachments/assets/e1028cc7-0cb8-4058-b479-2a6df68293fa" />
+  <img src="Images/Image%205.png" img width="407" height="221" alt="Untitled Diagram-Page-5 drawio">
+  <img src="Images/Image%206.png" img width="1812" height="573" alt="Untitled Diagram-Page-1 drawio">
 </p>
 
 ---
@@ -85,13 +85,13 @@ This project focuses on analyzing network traffic and observing how firewall rul
 2. Select the **Windows x64 Installer**
 
 <p align="center">
-  <img width="846" height="620" alt="Untitled Diagram-Page-2 drawio" src="https://github.com/user-attachments/assets/7269041b-2383-48b5-8f41-ab826db5bb18" />
+  <img src="Images/Image%207.png" img width="846" height="620" alt="Untitled Diagram-Page-2 drawio">
 </p>
 
 3. When asked check the box that says **Install Npcap**
 
 <p align="center">
-  <img width="497" height="386" alt="Untitled Diagram-Page-3 drawio" src="https://github.com/user-attachments/assets/66b2371e-21e5-4626-9838-db2595dff964" />
+  <img src="Images/Image%208.png" img width="497" height="386" alt="Untitled Diagram-Page-3 drawio">
 </p>
 
 4. Complete Install
@@ -105,7 +105,7 @@ This project focuses on analyzing network traffic and observing how firewall rul
 3. Click the **Sharkfin** in the upper left corner
 
 <p align="center">
-  <img width="753" height="579" alt="Untitled Diagram-Page-4 drawio" src="https://github.com/user-attachments/assets/485549d7-cf10-4b13-91a5-6d625ba7310d" />
+  <img src="Images/Image%209.png" img width="753" height="579" alt="Untitled Diagram-Page-4 drawio">
 </p>
 
 ---
@@ -118,7 +118,7 @@ This project focuses on analyzing network traffic and observing how firewall rul
   - Check where it says **Private IP Address**
 
 <p align="center">
-  <img width="445" height="249" alt="Untitled Diagram-Page-15 drawio" src="https://github.com/user-attachments/assets/1ca6cde5-be99-44b1-9c2e-b66cbb9ee5cb" />
+  <img src="Images/Image%2010.png" img width="445" height="249" alt="Untitled Diagram-Page-15 drawio">
 </p>
 
 2. Open **Windows PowerShell**
@@ -126,14 +126,14 @@ This project focuses on analyzing network traffic and observing how firewall rul
 
 
 <p align="center">
-  <img width="716" height="374" alt="Untitled Diagram-Page-5 drawio" src="https://github.com/user-attachments/assets/7abb8b28-13ea-4aa7-b6d9-4903ff6de08f" />
+  <img src="Images/Image%2011.png" img width="716" height="374" alt="Untitled Diagram-Page-5 drawio">
 </p>
 
 4. In **Wireshark** search **icmp** in the search bar
 5. Observe the ICMP traffic
 
 <p align="center">
-  <img width="943" height="702" alt="Untitled Diagram-Page-6 drawio" src="https://github.com/user-attachments/assets/afadaee0-67e6-494c-87f7-750e17354c22" />
+  <img src="Images/Image%2012.png" img width="943" height="702" alt="Untitled Diagram-Page-6 drawio>
 </p>
 
 ---
@@ -145,14 +145,14 @@ This project focuses on analyzing network traffic and observing how firewall rul
 3. Click the **Network Security Group**
 
 <p align="center">
-  <img width="1086" height="508" alt="Untitled Diagram-Page-7 drawio" src="https://github.com/user-attachments/assets/d568813e-1ab3-4735-b323-f788ab727ea5" />
+  <img src="Images/Image%2013.png" img width="1086" height="508" alt="Untitled Diagram-Page-7 drawio">
 </p>
 
 4. Open **Settings** then **Inbound Security Rules**
 5. Select **Add**
 
 <p align="center">
-  <img width="843" height="654" alt="Untitled Diagram-Page-8 drawio" src="https://github.com/user-attachments/assets/e4eccb3b-a391-494d-a183-eea6f8d2be2f" />
+  <img src="Images/Image%2014.png" img width="843" height="654" alt="Untitled Diagram-Page-8 drawio">
 </p>
 
 6. For the rule make the following changes:
@@ -163,17 +163,17 @@ This project focuses on analyzing network traffic and observing how firewall rul
 7. **Add** rule
 
 <p align="center">
-  <img width="571" height="901" alt="Untitled Diagram-Page-9 drawio" src="https://github.com/user-attachments/assets/334259de-30d6-4404-95a8-4042897e72f8" />
+  <img src="Images/Image%2015.png" img width="571" height="901" alt="Untitled Diagram-Page-9 drawio">
 </p>
 
 8. Observe the changes in network traffic in Windows PowerShell and Wireshark
 
 <p align="center">
-  <img width="855" height="383" alt="Untitled Diagram-Page-10 drawio" src="https://github.com/user-attachments/assets/92cdcc27-662b-47ce-aaf5-83c3bd806c19" />
+  <img src="Images/Image%2016.png" img width="855" height="383" alt="Untitled Diagram-Page-10 drawio">
 </p>
 
 <p align="center">
-  <img width="935" height="665" alt="Untitled Diagram-Page-11 drawio" src="https://github.com/user-attachments/assets/21a70ac8-c1fe-4257-99d4-7da1574b66ab" />
+  <img src="Images/Image%2017.png" img width="935" height="665" alt="Untitled Diagram-Page-11 drawio">
 </p>
 
 ---
@@ -184,16 +184,16 @@ This project focuses on analyzing network traffic and observing how firewall rul
 2. Click the **trashcan** to the right of the rule
 
 <p align="center">
-  <img width="1586" height="326" alt="Untitled Diagram-Page-12 drawio" src="https://github.com/user-attachments/assets/39d7de52-97af-4b37-a524-7c7930711058" />
+  <img src="Images/Image%2018.png" img width="1586" height="326" alt="Untitled Diagram-Page-12 drawio">
 </p>
 
 3. Confirm the deletion
 4. Observe the changes in network traffic in Windows PowerShell and Wireshark
 
 <p align="center">
-  <img width="855" height="404" alt="Untitled Diagram-Page-13 drawio" src="https://github.com/user-attachments/assets/724f86ad-1011-4739-851d-4789703cf78c" />
+  <img src="Images/Image%2019.png" img width="855" height="404" alt="Untitled Diagram-Page-13 drawio">
 </p>
 
 <p align="center">
-  <img width="940" height="669" alt="Untitled Diagram-Page-14 drawio" src="https://github.com/user-attachments/assets/b73b25d0-95a4-4c5a-bb7e-77b753427688" />
+  <img src="Images/Image%2020.png" img width="940" height="669" alt="Untitled Diagram-Page-14 drawio">
 </p>
